@@ -42,3 +42,12 @@ Incremental Instances is a series of live electroacoustic performances in which 
     style="position:absolute;top:0;left:0;width:100%;height:100%;"
   ></iframe>
 </div>
+
+<div class="projects">
+<div class="row row-cols-1 row-cols-md-3">
+  {% assign sub_projects = site.projects | where_exp: "p", "p.category == 'incrementalinstances' or p.parent == 'incrementalinstances'" | sort: "importance" | reverse %}
+  {% for project in sub_projects %}
+    {% include projects.liquid %}
+  {% endfor %}
+</div>
+</div>
