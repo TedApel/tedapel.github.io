@@ -7,7 +7,7 @@ first_name: Ted
 middle_name:
 last_name: Apel
 contact_note: #
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: >- # the ">-" symbol means to ignore newlines until "footer_text:"
   Ted Apel is a sound artist whose work explores how sound becomes intelligible through material systems, speculative sonic processes, and distributed listening.
 footer_text: #
 keywords: Ted Apel, soundart # add your own keywords or leave empty
@@ -106,7 +106,7 @@ max_width: 800px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
 og_image: assets/img/TedApel.jpg # The site-wide (default for all links) Open Graph preview image
 
