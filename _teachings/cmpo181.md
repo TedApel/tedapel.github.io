@@ -1,10 +1,12 @@
 ---
 layout: course
 title: "CMPO 181: Introduction to Music Technology"
-description: "Victoria University of Wellington, New Zealand"
+description: "Victoria University of Wellington"
 year: 2014
-term: Trimester 1
-instructor: Ted Apel
 ---
 
-Trimester 1 2014, Trimester 1 2013
+An introduction to key aspects of acoustics and music technology.
+
+Victoria University of Wellington  
+Trimester 1, 2014  
+Trimester 1, 2013

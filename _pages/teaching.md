@@ -1,10 +1,10 @@
 ---
 layout: page
-permalink: /teaching_new/
-title: teaching (new)
+permalink: /teaching/
+title: teaching
 description:
-nav: false
-published: false
+nav: true
+nav_order: 5
 ---
 
 {% include courses.liquid %}

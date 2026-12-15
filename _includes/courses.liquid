@@ -1,19 +1,22 @@
 {% if site.teachings %}
   <div class="courses">
-    {% assign sorted_courses = site.teachings | sort: 'year' | reverse %}
+    {% assign courses_by_year = site.teachings | sort: 'year' | reverse | group_by: 'year' %}
     <div class="course-list">
-      {% for course in sorted_courses %}
-        <div class="course-item">
-          <h5 class="course-title">
-            <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
-          </h5>
+      {% for year_group in courses_by_year %}
+        {% assign year_courses = year_group.items | sort: 'title' %}
+        {% for course in year_courses %}
+          <div class="course-item">
+            <h5 class="course-title">
+              <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
+            </h5>
 
-          <div class="course-meta">
-            {% if course.description %}
-              <span class="course-description">{{ course.description }}</span>
-            {% endif %}
+            <div class="course-meta">
+              {% if course.description %}
+                <span class="course-description">{{ course.description }}</span>
+              {% endif %}
+            </div>
           </div>
-        </div>
+        {% endfor %}
       {% endfor %}
     </div>
   </div>

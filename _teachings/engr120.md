@@ -1,10 +1,12 @@
 ---
 layout: course
-title: "Engr 120: Introduction to Engineering Lab"
+title: "ENGR 120: Introduction to Engineering"
 description: "Boise State University"
 year: 2013
-term: Fall
-instructor: Ted Apel
 ---
 
-Fall 2013, Fall 2012
+Students use critical thinking and gain design-oriented engineering experiences by working through projects that expose them to the engineering disciplines. Professional skill development includes teamwork, oral and written communication, and professional/ethical responsibility.
+
+Boise State University  
+Fall 2013  
+Fall 2012

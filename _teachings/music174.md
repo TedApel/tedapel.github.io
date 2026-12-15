@@ -1,10 +1,12 @@
 ---
 layout: course
-title: "Music 174: Audio and MIDI Studio Techniques"
+title: "MUS 174: Audio/MIDI Studio Techniques"
 description: "University of California, San Diego"
 year: 2001
-term: Spring
-instructor: Ted Apel
 ---
 
-Spring 2001 (174C), Winter 2001 (174B)
+Surveys hardware and software resources in an advanced analog/digital and media studio. Required course for use of the studio. Topics include: electronic and computer music, digital and analog audio signal mixing and manipulation, studio devices, interfacing, compositional applications, MIDI synchronization, performance and studio techniques, and student projects.
+
+University of California, San Diego  
+Spring 2001  
+Winter 2001
