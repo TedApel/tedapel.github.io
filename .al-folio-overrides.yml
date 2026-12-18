@@ -6,8 +6,8 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _includes/courses.liquid
     upstream_sha256: b302f66998945adce1c1bdd396a0123236e4c6b68d198f8bc092e4334b9d10fd
-    local_sha256: 03ffe50a1bac4fa8d10780d7190571ab504405af2576105730788ade662f3ac8
-    acknowledged_at: '2026-12-15'
+    local_sha256: c63e764e5fd34a6ac6f76ff7d49052f9f7aa6d2a041ffcbf1d644e6a9665dae5
+    acknowledged_at: '2026-12-17'
   _includes/header.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
@@ -50,6 +50,13 @@ overrides:
     upstream_sha256: f3c547969ef76219ca1eb21df09dce5a3daf32a1f491b1586f68e3213fa35f53
     local_sha256: 39a18fa09f1265752ebefef803f5291bc1e3dd974416896be75ff605be9bc108
     acknowledged_at: '2026-11-29'
+  _layouts/course.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/course.liquid
+    upstream_sha256: '0092ac0149378a29161b87727d2bb8132e74ceefa2e85400e3e851df9c77a30c'
+    local_sha256: '0507091c69941f5c4bb1e713cf50dbcac2933888e1ae2e53aa99688be4e6c60d'
+    acknowledged_at: '2026-12-17'
   assets/css/main.scss:
     owner: al_folio_core
     gem_version: 1.0.15

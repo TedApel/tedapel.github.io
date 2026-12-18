@@ -7,5 +7,5 @@ year: 2014
 
 Development of advanced abilities in interactive sonic arts techniques and concepts, resulting in the creation of an independently conceived original work.
 
-Victoria University of Wellington  
-Trimester 2, 2014
+Victoria University of Wellington<br>
+{% include course_offerings.liquid course="cmpo311" %}

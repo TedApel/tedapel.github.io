@@ -7,6 +7,5 @@ year: 2014
 
 Creative application of intermediate concepts in the development of interactive electronics, including learning in computer music programming, sound-based interactivity design, and concepts of interactivity and "performativity", as they apply to the domain of sonic arts.
 
-Victoria University of Wellington  
-Trimester 1, 2014  
-Trimester 1, 2013
+Victoria University of Wellington<br>
+{% include course_offerings.liquid course="cmpo211" %}

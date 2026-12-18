@@ -3,7 +3,7 @@
     {% assign courses_by_year = site.teachings | sort: 'year' | reverse | group_by: 'year' %}
     <div class="course-list">
       {% for year_group in courses_by_year %}
-        {% assign year_courses = year_group.items | sort: 'title' %}
+        {% assign year_courses = year_group.items | where_exp: 'c', 'c.course == nil' | sort: 'title' %}
         {% for course in year_courses %}
           <div class="course-item">
             <h5 class="course-title">

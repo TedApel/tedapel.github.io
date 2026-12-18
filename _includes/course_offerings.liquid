@@ -1,0 +1,11 @@
+{%- assign offerings = site.teachings | where: 'course', include.course | sort: 'date' | reverse -%}
+{%- for offering in offerings -%}
+  {%- capture label -%}{{ offering.term }} {{ offering.year }}{%- endcapture -%}
+  {%- if offering.label -%}{%- assign label = offering.label -%}{%- endif -%}
+  {%- if offering.nolink -%}
+    {{ label }}
+  {%- else -%}
+    <a href="{{ offering.url | relative_url }}">{{ label }}</a>
+  {%- endif %}
+  {%- unless forloop.last %}<br>{% endunless -%}
+{%- endfor -%}
